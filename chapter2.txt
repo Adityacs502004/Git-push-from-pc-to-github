@@ -1,0 +1,2 @@
+This is second chapter.
+Learning about git, github and version control.
